@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Φασματοσκοπία SERS & Υπολείμματα Φυτοφαρμάκων | Κωνσταντίνος Κωτσιονόπουλος</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #27ae60;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- NAVBAR --- */
+        .navbar {
+            background-color: #2c3e50 !important;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 2000;
+            height: 50px; 
+            display: flex;
+            align-items: center;
+            padding: 0;
+        }
+
+        .nav-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: inline-block;
+            padding: 6px 12px;
+            color: white !important;
+            border: 1.5px solid #27ae60;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.8em;
+            white-space: nowrap;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: #27ae60;
+        }
+
+        /* --- ARTICLE CONTAINER --- */
+        .container {
+            max-width: 800px; 
+            margin: 100px auto 30px auto; 
+            background: #fff;
+            padding: 50px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        .article-header {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        .article-header h1 {
+            color: var(--primary-color);
+            font-size: 2.2em;
+            line-height: 1.2;
+            margin: 0 0 10px 0;
+        }
+
+        .article-meta {
+            color: #777;
+            font-size: 0.9em;
+            font-style: italic;
+        }
+
+        .article-content p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+            text-align: justify;
+        }
+
+        .article-content ul {
+            margin-bottom: 25px;
+            font-size: 1.1em;
+            background: #fdfdfd;
+            padding: 20px 20px 20px 40px;
+            border-left: 4px solid var(--accent-color);
+            border-radius: 4px;
+        }
+
+        .article-content li {
+            margin-bottom: 10px;
+        }
+        
+        .article-content strong {
+            color: var(--primary-color);
+        }
+
+        .article-image {
+            display: block;
+            width: 100%;
+            max-width: 650px;
+            height: auto;
+            margin: 35px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border: 1px solid #eee;
+        }
+
+        /* --- REFERENCES SECTION --- */
+        .references {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #ccc;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .references h4 {
+            margin: 0 0 10px 0;
+            color: var(--primary-color);
+        }
+
+        .references ol {
+            padding-left: 20px;
+        }
+
+        .references li {
+            margin-bottom: 8px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+            border: 1px solid var(--accent-color);
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .back-link:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            background: #f9f9f9;
+            border-top: 1px solid #ddd;
+            margin-top: 50px;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 600px) {
+            .container { padding: 25px; width: 90%; margin-top: 80px; }
+            .article-header h1 { font-size: 1.6em; }
+            .nav-links a { font-size: 0.75em; padding: 5px 8px; }
+            .nav-links { gap: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-links">
+            <a href="index.html">Βιογραφικό</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Επικοινωνία</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="article-header">
+        <h1>Φασματοσκοπία SERS: Επιτόπια Ανίχνευση Υπολειμμάτων Φυτοφαρμάκων Πριν τη Συγκομιδή</h1>
+        <div class="article-meta">Γράφτηκε από: Κωνσταντίνος Κωτσιονόπουλος | Γεωπόνος MSc | Νοέμβριος 2026</div>
+    </div>
+
+    <div class="article-content">
+        <p>Η συμμόρφωση των αγροτικών προϊόντων με τα αυστηρά Ανώτατα Όρια Υπολειμμάτων (Maximum Residue Limits - MRLs) της Ευρωπαϊκής Ένωσης αποτελεί κρίσιμο παράγοντα για την εμπορική βιωσιμότητα και την εξαγωγική δυναμική κάθε εκμετάλλευσης. Παραδοσιακά, η επιβεβαίωση της υποβάθμισης των δραστικών ουσιών μετά την παρέλευση του Χρόνου Αναμονής (Pre-Harvest Interval - PHI) απαιτεί δειγματοληψία και αποστολή σε διαπιστευμένα εργαστήρια χρωματογραφίας (GC-MS ή LC-MS/MS). Η διαδικασία αυτή συνεπάγεται υψηλό κόστος και πολυήμερη αναμονή, συχνά ασύμβατη με τα στενά χρονικά περιθώρια συγκομιδής ευπαθών οπωροκηπευτικών. Η σύγχρονη αναλυτική αγροτεχνολογία ξεπερνά αυτόν τον σκόπελο μέσω της <strong>Φασματοσκοπίας Raman Ενισχυμένης Επιφάνειας (Surface-Enhanced Raman Spectroscopy - SERS)</strong>.</p>
+
+        <p>Η φασματοσκοπία Raman βασίζεται στην ανελαστική σκέδαση μονοχρωματικού φωτός λέιζερ από τα μόρια ενός δείγματος, παράγοντας ένα μοναδικό «μοριακό δακτυλικό αποτύπωμα» (vibrational fingerprint) για κάθε χημική ένωση. Ενώ το κλασικό σήμα Raman είναι ασθενές για ανίχνευση ιχνών, η τεχνική <strong>SERS</strong> ενισχύει το ηλεκτρομαγνητικό πεδίο κατά $10^6$ έως $10^{10}$ φορές. Αυτό επιτυγχάνεται με την επαφή του δείγματος με νανοδομημένες μεταλλικές επιφάνειες ευγενών μετάλλων (κυρίως νανοσωματίδια αργύρου ή χρυσού). Στη σύγχρονη εφαρμογή πεδίου, χρησιμοποιούνται <strong>εύκαμπτα, διαφανή νανο-υποστρώματα (flexible SERS tapes / hydrogels)</strong> που πιέζονται απαλά πάνω στην επιδερμίδα του καρπού ή του φύλλου, απορροφώντας τα επιφανειακά υπολείμματα χωρίς καμία καταστροφή του προϊόντος.</p>
+
+        <img src="sers-pesticide-detection.jpg" alt="Φορητός φασματογράφος SERS για επιτόπιο έλεγχο υπολειμμάτων φυτοφαρμάκων" class="article-image">
+
+        <p>Η σάρωση του εύκαμπτου υποστρώματος με έναν φορητό φασματογράφο χειρός διαρκεί λιγότερο από 10 δευτερόλεπτα. Τα φασματικά δεδομένα αναλύονται επί τόπου από ενσωματωμένους αλγορίθμους χημειομετρίας και μηχανικής μάθησης (όπως Support Vector Machines και 1D-CNNs), οι οποίοι ταυτοποιούν ταυτόχρονα πολλαπλές δραστικές ουσίες —από οργανοφωσφορικά και πυρεθροειδή εντομοκτόνα έως συστηματικά μυκητοκτόνα— ποσοτικοποιώντας τη συγκέντρωσή τους σε επίπεδο parts-per-billion (ppb).</p>
+
+        <p>Τα επιστημονικά τεκμηριωμένα πλεονεκτήματα της ενσωμάτωσης της τεχνολογίας SERS στη διαχείριση της συγκομιδής περιλαμβάνουν:</p>
+
+        <ul>
+            <li><strong>Άμεση Επιβεβαίωση του Χρόνου Αναμονής (PHI):</strong> Ο γεωπόνος μπορεί να ελέγξει επιτόπου αν ο ρυθμός φωτοδιάσπασης και μεταβολισμού του σκευάσματος (επηρεαζόμενος από τη θερμοκρασία και την ηλιοφάνεια) έχει ολοκληρωθεί, αποτρέποντας την πρόωρη συγκομιδή.</li>
+            <li><strong>Μη Καταστροφικός Έλεγχος Υψηλής Ακρίβειας:</strong> Η χρήση εύκαμπτων μεμβρανών επιτρέπει την ανάλυση μεγάλου αριθμού δειγμάτων σε όλη την έκταση του αγροτεμαχίου χωρίς απώλεια εμπορεύσιμων καρπών και χωρίς χρήση τοξικών διαλυτών εκχύλισης.</li>
+            <li><strong>Θωράκιση της Ιχνηλασιμότητας και των Εξαγωγών:</strong> Η σύνδεση των μετρήσεων SERS με ψηφιακά ημερολόγια αγρού και πλατφόρμες ποιότητας παρέχει αδιάσειστη τεκμηρίωση ασφάλειας τροφίμων πριν τη φόρτωση, εκμηδενίζοντας τον κίνδυνο απόρριψης παρτίδων στα σύνορα.</li>
+        </ul>
+
+        <p>Η μεταφορά της μοριακής φασματοσκοπίας από το αναλυτικό εργαστήριο απευθείας στο χέρι του γεωπόνου σηματοδοτεί μια νέα εποχή στη διασφάλιση ποιότητας. Συνδυάζοντας τη νανοφωτονική με την τεχνητή νοημοσύνη, η τεχνολογία SERS προσφέρει τον απόλυτο έλεγχο της υπολειμματικότητας, προστατεύοντας τη δημόσια υγεία και ενισχύοντας την ανταγωνιστικότητα της σύγχρονης αγροτικής παραγωγής.</p>
+    </div>
+
+    <!-- ΒΙΒΛΙΟΓΡΑΦΙΚΕΣ ΑΝΑΦΟΡΕΣ -->
+    <div class="references">
+        <h4>Επιστημονικές Πηγές:</h4>
+        <ol>
+            <li><strong>Pang, S., Yang, T., & He, L. (2016).</strong> <em>Review of surface enhanced Raman spectroscopic (SERS) detection of synthetic chemical pesticides.</em> TrAC Trends in Analytical Chemistry, 85, 73-82.</li>
+            <li><strong>Chen, J., et al. (2016).</strong> <em>Flexible and adhesive surface-enhanced Raman scattering active tape for rapid detection of pesticide residues in fruits and vegetables.</em> Analytical Chemistry, 88(4), 2149-2155.</li>
+            <li><strong>Jiang, Y., et al. (2018).</strong> <em>Surface-enhanced Raman spectroscopy for the detection of pesticide residues on fruit and vegetable surfaces: A review.</em> Journal of Agricultural and Food Chemistry, 66(34), 8913-8924.</li>
+            <li><strong>European Commission (2005).</strong> <em>Regulation (EC) No 396/2005 on maximum residue levels of pesticides in or on food and feed of plant and animal origin.</em> Official Journal of the European Union, L 70.</li>
+        </ol>
+    </div>
+
+    <a href="blog.html" class="back-link">← Επιστροφή στο Blog</a>
+</div>
+
+<footer>
+    <p>© 2026 Κωνσταντίνος Κωτσιονόπουλος | Γεωπονικό Blog</p>
+</footer>
+
+</body>
+</html>
