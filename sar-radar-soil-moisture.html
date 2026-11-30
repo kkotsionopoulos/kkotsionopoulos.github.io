@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Δορυφορικά Ραντάρ SAR & Εδαφική Υγρασία | Κωνσταντίνος Κωτσιονόπουλος</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #27ae60;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- NAVBAR --- */
+        .navbar {
+            background-color: #2c3e50 !important;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 2000;
+            height: 50px; 
+            display: flex;
+            align-items: center;
+            padding: 0;
+        }
+
+        .nav-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: inline-block;
+            padding: 6px 12px;
+            color: white !important;
+            border: 1.5px solid #27ae60;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.8em;
+            white-space: nowrap;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: #27ae60;
+        }
+
+        /* --- ARTICLE CONTAINER --- */
+        .container {
+            max-width: 800px; 
+            margin: 100px auto 30px auto; 
+            background: #fff;
+            padding: 50px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        .article-header {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        .article-header h1 {
+            color: var(--primary-color);
+            font-size: 2.2em;
+            line-height: 1.2;
+            margin: 0 0 10px 0;
+        }
+
+        .article-meta {
+            color: #777;
+            font-size: 0.9em;
+            font-style: italic;
+        }
+
+        .article-content p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+            text-align: justify;
+        }
+
+        .article-content ul {
+            margin-bottom: 25px;
+            font-size: 1.1em;
+            background: #fdfdfd;
+            padding: 20px 20px 20px 40px;
+            border-left: 4px solid var(--accent-color);
+            border-radius: 4px;
+        }
+
+        .article-content li {
+            margin-bottom: 10px;
+        }
+        
+        .article-content strong {
+            color: var(--primary-color);
+        }
+
+        .article-image {
+            display: block;
+            width: 100%;
+            max-width: 650px;
+            height: auto;
+            margin: 35px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border: 1px solid #eee;
+        }
+
+        /* --- REFERENCES SECTION --- */
+        .references {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #ccc;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .references h4 {
+            margin: 0 0 10px 0;
+            color: var(--primary-color);
+        }
+
+        .references ol {
+            padding-left: 20px;
+        }
+
+        .references li {
+            margin-bottom: 8px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+            border: 1px solid var(--accent-color);
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .back-link:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            background: #f9f9f9;
+            border-top: 1px solid #ddd;
+            margin-top: 50px;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 600px) {
+            .container { padding: 25px; width: 90%; margin-top: 80px; }
+            .article-header h1 { font-size: 1.6em; }
+            .nav-links a { font-size: 0.75em; padding: 5px 8px; }
+            .nav-links { gap: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-links">
+            <a href="index.html">Βιογραφικό</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Επικοινωνία</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="article-header">
+        <h1>Δορυφορικά Ραντάρ SAR: Μέτρηση Εδαφικής Υγρασίας Κάτω από Πυκνή Βλάστηση & Νεφώσεις</h1>
+        <div class="article-meta">Γράφτηκε από: Κωνσταντίνος Κωτσιονόπουλος | Γεωπόνος MSc | Νοέμβριος 2026</div>
+    </div>
+
+    <div class="article-content">
+        <p>Η οπτική δορυφορική τηλεπισκόπηση (όπως οι αποστολές Sentinel-2 και Landsat) έχει μετασχηματίσει τη γεωργία ακριβείας, προσφέροντας πολύτιμα δεδομένα για τη βλάστηση. Ωστόσο, οι παθητικοί οπτικοί αισθητήρες εξαρτώνται από την ηλιακή ακτινοβολία και παρουσιάζουν δύο κρίσιμους περιορισμούς: αδυνατούν να διαπεράσουν τη νεφοκάλυψη —αφήνοντας μεγάλα χρονικά κενά κατά τους φθινοπωρινούς και χειμερινούς μήνες— και καταγράφουν μόνο την επιφάνεια του φυλλώματος, χωρίς να «βλέπουν» το έδαφος κάτω από την κόμη. Η υπέρβαση αυτών των εμποδίων επιτυγχάνεται μέσω των ενεργών μικροκυματικών αισθητήρων <strong>Ραντάρ Συνθετικού Διαφράγματος (Synthetic Aperture Radar - SAR)</strong>.</p>
+
+        <p>Σε αντίθεση με τους οπτικούς δορυφόρους, τα συστήματα SAR (όπως η ευρωπαϊκή αποστολή <strong>Sentinel-1</strong> στη ζώνη C-band και η νέα αποστολή <strong>NISAR</strong> στη ζώνη L-band) εκπέμπουν τους δικούς τους μικροκυματικούς παλμούς προς τη Γη και καταγράφουν το <strong>σήμα οπισθοσκέδασης (backscatter coefficient, $\sigma^0$)</strong>. Επειδή τα μικροκύματα έχουν μεγάλο μήκος κύματος, διαπερνούν ανεμπόδιστα τα σύννεφα, τη βροχή και το σκότος. Επιπλέον, η ένταση της οπισθοσκέδασης εξαρτάται άμεσα από τη <strong>διηλεκτρική σταθερά ($\varepsilon$)</strong> του εδάφους. Καθώς το νερό έχει διηλεκτρική σταθερά περίπου 80, ενώ το ξηρό έδαφος κάτω από 5, οποιαδήποτε μεταβολή στην ογκομετρική υγρασία του εδάφους μεταβάλλει δραστικά το επιστρεφόμενο σήμα ραντάρ.</p>
+
+        <img src="sar-soil-moisture.jpg" alt="Δορυφορική χαρτογράφηση εδαφικής υγρασίας με ραντάρ SAR" class="article-image">
+
+        <p>Η αξιοποίηση της πολλαπλής πόλωσης (π.χ. VV και VH) σε συνδυασμό με μοντέλα σκέδασης (όπως το <em>Water Cloud Model</em>) επιτρέπει τον διαχωρισμό της συμβολής της βλάστησης από το σήμα του εδάφους. Με τη χρήση αλγορίθμων μηχανικής μάθησης που βαθμονομούνται με επίγειους αισθητήρες υγρασίας IoT, παράγονται χάρτες <strong>Επιφανειακής Εδαφικής Υγρασίας (Surface Soil Moisture - SSM)</strong> υψηλής χωρικής ανάλυσης (10–20 μέτρα) ανά τακτά χρονικά διαστήματα, ανεξαρτήτως καιρικών συνθηκών.</p>
+
+        <p>Τα επιστημονικά τεκμηριωμένα πλεονεκτήματα της ενσωμάτωσης δεδομένων SAR στη διαχείριση των καλλιεργειών περιλαμβάνουν:</p>
+
+        <ul>
+            <li><strong>Αδιάλειπτη Παρακολούθηση (All-Weather Monitoring):</strong> Πλήρης κάλυψη της εδαφικής υγρασίας και της βιομάζας ακόμα και σε περιόδους παρατεταμένης νεφοκάλυψης, εξασφαλίζοντας συνεχή ροή δεδομένων στα Συστήματα Υποστήριξης Αποφάσεων (DSS).</li>
+            <li><strong>Βελτιστοποίηση Άρδευσης σε Μεγάλη Κλίμακα:</strong> Ο εντοπισμός ζωνών υδατικού ελλείμματος σε επίπεδο αγροτεμαχίου μειώνει την ανάγκη εγκατάστασης πυκνού δικτύου φυσικών αισθητήρων, κατευθύνοντας τη διαφοροποιημένη άρδευση (VRI).</li>
+            <li><strong>Ανίχνευση Πλημμυρών, Ακαλλιέργειας και Φαινολογικών Σταδίων:</strong> Η ευαισθησία του SAR στην τραχύτητα της επιφάνειας και τη γεωμετρία των φυτών επιτρέπει την ακριβή χαρτογράφηση της κατεργασίας του εδάφους (tillage), της ανάπτυξης των σιτηρών και των ζημιών από πλημμυρικά φαινόμενα.</li>
+        </ul>
+
+        <p>Η σύντηξη (data fusion) οπτικών δεικτών και μικροκυματικών δεδομένων SAR αποτελεί το επόμενο μεγάλο βήμα στη γεωργική τηλεπισκόπηση. Παρέχοντας αδιάλειπτη πληροφόρηση για τη δυναμική του νερού στο έδαφος κάτω από κάθε καιρική συνθήκη, τα δορυφορικά ραντάρ θωρακίζουν την αγροτική παραγωγή απέναντι στην κλιματική αβεβαιότητα.</p>
+    </div>
+
+    <!-- ΒΙΒΛΙΟΓΡΑΦΙΚΕΣ ΑΝΑΦΟΡΕΣ -->
+    <div class="references">
+        <h4>Επιστημονικές Πηγές:</h4>
+        <ol>
+            <li><strong>Ulaby, F. T., Batlivala, P. P., & Dobson, M. C. (1978).</strong> <em>Microwave backscatter dependence on surface roughness, soil moisture, and soil texture: Part I-Bare soil.</em> IEEE Transactions on Geoscience Electronics, 16(4), 286-295.</li>
+            <li><strong>Attema, E. P. W., & Ulaby, F. T. (1978).</strong> <em>Vegetation modeled as a water cloud.</em> Radio Science, 13(2), 357-364.</li>
+            <li><strong>Bauer-Marschallinger, B., et al. (2019).</strong> <em>Toward global soil moisture monitoring with Sentinel-1: Harnessing assets and overcoming obstacles.</em> IEEE Transactions on Geoscience and Remote Sensing, 57(1), 520-539.</li>
+            <li><strong>McNairn, H., & Shang, J. (2016).</strong> <em>A review of multitemporal synthetic aperture radar (SAR) for crop monitoring.</em> Multitemporal Remote Sensing, Springer, 317-340.</li>
+        </ol>
+    </div>
+
+    <a href="blog.html" class="back-link">← Επιστροφή στο Blog</a>
+</div>
+
+<footer>
+    <p>© 2026 Κωνσταντίνος Κωτσιονόπουλος | Γεωπονικό Blog</p>
+</footer>
+
+</body>
+</html>
