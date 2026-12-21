@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Συντηρητική Γεωργία Ακριβείας & Roller-Crimper | Κωνσταντίνος Κωτσιονόπουλος</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #27ae60;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- NAVBAR --- */
+        .navbar {
+            background-color: #2c3e50 !important;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 2000;
+            height: 50px; 
+            display: flex;
+            align-items: center;
+            padding: 0;
+        }
+
+        .nav-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: inline-block;
+            padding: 6px 12px;
+            color: white !important;
+            border: 1.5px solid #27ae60;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.8em;
+            white-space: nowrap;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: #27ae60;
+        }
+
+        /* --- ARTICLE CONTAINER --- */
+        .container {
+            max-width: 800px; 
+            margin: 100px auto 30px auto; 
+            background: #fff;
+            padding: 50px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        .article-header {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        .article-header h1 {
+            color: var(--primary-color);
+            font-size: 2.2em;
+            line-height: 1.2;
+            margin: 0 0 10px 0;
+        }
+
+        .article-meta {
+            color: #777;
+            font-size: 0.9em;
+            font-style: italic;
+        }
+
+        .article-content p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+            text-align: justify;
+        }
+
+        .article-content ul {
+            margin-bottom: 25px;
+            font-size: 1.1em;
+            background: #fdfdfd;
+            padding: 20px 20px 20px 40px;
+            border-left: 4px solid var(--accent-color);
+            border-radius: 4px;
+        }
+
+        .article-content li {
+            margin-bottom: 10px;
+        }
+        
+        .article-content strong {
+            color: var(--primary-color);
+        }
+
+        .article-image {
+            display: block;
+            width: 100%;
+            max-width: 650px;
+            height: auto;
+            margin: 35px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border: 1px solid #eee;
+        }
+
+        /* --- REFERENCES SECTION --- */
+        .references {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #ccc;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .references h4 {
+            margin: 0 0 10px 0;
+            color: var(--primary-color);
+        }
+
+        .references ol {
+            padding-left: 20px;
+        }
+
+        .references li {
+            margin-bottom: 8px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+            border: 1px solid var(--accent-color);
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .back-link:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            background: #f9f9f9;
+            border-top: 1px solid #ddd;
+            margin-top: 50px;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 600px) {
+            .container { padding: 25px; width: 90%; margin-top: 80px; }
+            .article-header h1 { font-size: 1.6em; }
+            .nav-links a { font-size: 0.75em; padding: 5px 8px; }
+            .nav-links { gap: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-links">
+            <a href="index.html">Βιογραφικό</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Επικοινωνία</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="article-header">
+        <h1>Συντηρητική Γεωργία Ακριβείας: Roller-Crimper & IoT για Σταθεροποίηση Οργανικού Άνθρακα</h1>
+        <div class="article-meta">Γράφτηκε από: Κωνσταντίνος Κωτσιονόπουλος | Γεωπόνος MSc | Δεκέμβριος 2026</div>
+    </div>
+
+    <div class="article-content">
+        <p>Η εντατική κατεργασία του εδάφους με συμβατικά άροτρα και φρέζες επιταχύνει την οξείδωση της οργανικής ουσίας, καταστρέφει τα εδαφικά συσσωματώματα και καθιστά τα αγροοικοσυστήματα ευάλωτα στην υδατική και αιολική διάβρωση. Στον αντίποδα, η Συντηρητική Γεωργία (Conservation Agriculture) βασίζεται στην ακαλλιέργεια (No-Till) και τη μόνιμη εδαφοκάλυψη. Ωστόσο, η τερμάτιση των χειμερινών καλλιεργειών κάλυψης (όπως η σίκαλη <em>Secale cereale</em> ή ο βίκος <em>Vicia sativa</em>) την άνοιξη απαιτούσε παραδοσιακά την εφαρμογή μη εκλεκτικών χημικών ζιζανιοκτόνων (π.χ. γλυφοσάτη). Η σύγχρονη αγροτεχνολογία αντικαθιστά τη χημική επέμβαση με <strong>έξυπνα μηχανικά συστήματα Roller-Crimper</strong> καθοδηγούμενα από αισθητήρες πεδίου.</p>
+
+        <p>Ο κύλινδρος <strong>Roller-Crimper</strong> φέρει ελικοειδείς αμβλείες λεπίδες σε διάταξη chevron, οι οποίες συνθλίβουν τους αγγειακούς δεσμούς των στελεχών της καλλιέργειας κάλυψης χωρίς να τα τεμαχίζουν. Με τον τρόπο αυτό διακόπτεται η ροή των χυμών, το φυτό αποξηραίνεται φυσικά και σχηματίζει ένα πυκνό, ομοιόμορφο στρώμα φυτικών υπολειμμάτων (mulch) στην επιφάνεια του εδάφους. Για να επιτευχθεί πλήρης θανάτωση χωρίς αναβλάστηση, η επέμβαση πρέπει να εκτελεστεί αυστηρά στο φαινολογικό στάδιο της άνθησης (anthesis). Εδώ επεμβαίνουν τα <strong>συστήματα τηλεπισκόπησης (UAVs με αισθητήρες LiDAR και πολυφασματικές κάμερες)</strong>, τα οποία χαρτογραφούν τη βιομάζα και τον δείκτη ωρίμανσης (NDRE) σε όλο το αγροτεμάχιο, προσδιορίζοντας το ακριβές χρονικό παράθυρο επέμβασης.</p>
+
+        <img src="roller-crimper-no-till.jpg" alt="Μηχανική κατάκλιση καλλιέργειας κάλυψης με κύλινδρο Roller-Crimper και σπαρτική ακαλλιέργειας" class="article-image">
+
+        <p>Η σύγχρονη εξέλιξη του συστήματος ενσωματώνει <strong>αισθητήρες πίεσης και RTK-GPS</strong> στον συνδυασμό εμπρόσθιου Roller-Crimper και οπίσθιας πνευματικής σπαρτικής ακαλλιέργειας (Direct Seeder), εκτελώντας κατάκλιση και σπορά της κύριας εαρινής καλλιέργειας σε ένα μόνο πέρασμα. Ταυτόχρονα, τηλεμετρικοί αισθητήρες εδάφους IoT καταγράφουν τη θερμοκρασία και την ογκομετρική υγρασία κάτω από το στρώμα του mulch, ρυθμίζοντας δυναμικά το βάθος σποράς και την έναρξη της άρδευσης.</p>
+
+        <p>Τα επιστημονικά τεκμηριωμένα πλεονεκτήματα της Συντηρητικής Γεωργίας Ακριβείας περιλαμβάνουν:</p>
+
+        <ul>
+            <li><strong>Καταστολή Ζιζανίων Χωρίς Χημικά:</strong> Το πυκνό στρώμα βιομάζας εμποδίζει τη διέλευση της φωτοσυνθετικά ενεργού ακτινοβολίας (PAR) στο έδαφος, ενώ απελευθερώνει αλληλοπαθητικές ενώσεις (όπως βενζοξαζινόλες από τη σίκαλη), μειώνοντας το φύτρωμα των ζιζανίων έως και 85%.</li>
+            <li><strong>Διατήρηση Εδαφικής Υγρασίας και Θερμική Μόνωση:</strong> Η κάλυψη μειώνει την επιφανειακή εξάτμιση κατά 25% έως 40% και αποτρέπει τις ακραίες διακυμάνσεις θερμοκρασίας στη ριζοσφαίρα κατά τους θερινούς καύσωνες.</li>
+            <li><strong>Αύξηση και Σταθεροποίηση Οργανικού Άνθρακα (SOC):</strong> Η απουσία μηχανικής αναμόχλευσης διατηρεί ανέπαφο το δίκτυο των μυκορριζικών μυκήτων (glomalin), ενισχύοντας τη μακροχρόνια δέσμευση άνθρακα και τη βελτίωση της εδαφικής γονιμότητας.</li>
+        </ul>
+
+        <p>Η σύζευξη της μηχανολογικής καινοτομίας του Roller-Crimper με την ψηφιακή γεωργία ακριβείας αποδεικνύει ότι η παραγωγικότητα και η αναγέννηση του εδάφους μπορούν να συμπορευτούν. Για τον σύγχρονο γεωπόνο, η διαχείριση της βιομάζας και του εδαφικού μικροκλίματος αποτελεί το κλειδί για ανθεκτικές, κλιματικά ουδέτερες και οικονομικά βιώσιμες εκμεταλλεύσεις.</p>
+    </div>
+
+    <!-- ΒΙΒΛΙΟΓΡΑΦΙΚΕΣ ΑΝΑΦΟΡΕΣ -->
+    <div class="references">
+        <h4>Επιστημονικές Πηγές:</h4>
+        <ol>
+            <li><strong>Ashford, D. L., & Reeves, D. W. (2003).</strong> <em>Use of a mechanical roller-crimper as an alternative kill method for cover crops.</em> American Journal of Alternative Agriculture, 18(1), 37-45.</li>
+            <li><strong>Mirsky, S. B., et al. (2012).</strong> <em>Conservation tillage issues: Cover crop-based organic rotational no-till grain production in the mid-Atlantic region, USA.</em> Renewable Agriculture and Food Systems, 27(1), 31-40.</li>
+            <li><strong>Lal, R. (2015).</strong> <em>Sequestering carbon and increasing productivity by conservation agriculture.</em> Journal of Soil and Water Conservation, 70(3), 55A-62A.</li>
+            <li><strong>Kornecki, T. S., Price, A. J., & Raper, R. L. (2009).</strong> <em>Performance of different roller designs in terminating rye cover crop and reducing draft force.</em> Transactions of the ASABE, 52(2), 383-391.</li>
+        </ol>
+    </div>
+
+    <a href="blog.html" class="back-link">← Επιστροφή στο Blog</a>
+</div>
+
+<footer>
+    <p>© 2026 Κωνσταντίνος Κωτσιονόπουλος | Γεωπονικό Blog</p>
+</footer>
+
+</body>
+</html>
