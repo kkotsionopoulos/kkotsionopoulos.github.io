@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ηλεκτρονικές Ρίνες (e-Noses) & Μετασυλλεκτική Ποιότητα | Κωνσταντίνος Κωτσιονόπουλος</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #27ae60;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- NAVBAR --- */
+        .navbar {
+            background-color: #2c3e50 !important;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 2000;
+            height: 50px; 
+            display: flex;
+            align-items: center;
+            padding: 0;
+        }
+
+        .nav-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: inline-block;
+            padding: 6px 12px;
+            color: white !important;
+            border: 1.5px solid #27ae60;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.8em;
+            white-space: nowrap;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: #27ae60;
+        }
+
+        /* --- ARTICLE CONTAINER --- */
+        .container {
+            max-width: 800px; 
+            margin: 100px auto 30px auto; 
+            background: #fff;
+            padding: 50px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        .article-header {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        .article-header h1 {
+            color: var(--primary-color);
+            font-size: 2.2em;
+            line-height: 1.2;
+            margin: 0 0 10px 0;
+        }
+
+        .article-meta {
+            color: #777;
+            font-size: 0.9em;
+            font-style: italic;
+        }
+
+        .article-content p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+            text-align: justify;
+        }
+
+        .article-content ul {
+            margin-bottom: 25px;
+            font-size: 1.1em;
+            background: #fdfdfd;
+            padding: 20px 20px 20px 40px;
+            border-left: 4px solid var(--accent-color);
+            border-radius: 4px;
+        }
+
+        .article-content li {
+            margin-bottom: 10px;
+        }
+        
+        .article-content strong {
+            color: var(--primary-color);
+        }
+
+        .article-image {
+            display: block;
+            width: 100%;
+            max-width: 650px;
+            height: auto;
+            margin: 35px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border: 1px solid #eee;
+        }
+
+        /* --- REFERENCES SECTION --- */
+        .references {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #ccc;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .references h4 {
+            margin: 0 0 10px 0;
+            color: var(--primary-color);
+        }
+
+        .references ol {
+            padding-left: 20px;
+        }
+
+        .references li {
+            margin-bottom: 8px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+            border: 1px solid var(--accent-color);
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .back-link:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            background: #f9f9f9;
+            border-top: 1px solid #ddd;
+            margin-top: 50px;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 600px) {
+            .container { padding: 25px; width: 90%; margin-top: 80px; }
+            .article-header h1 { font-size: 1.6em; }
+            .nav-links a { font-size: 0.75em; padding: 5px 8px; }
+            .nav-links { gap: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-links">
+            <a href="index.html">Βιογραφικό</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Επικοινωνία</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="article-header">
+        <h1>Ηλεκτρονικές Ρίνες (e-Noses) & Αισθητήρες VOCs: Έξυπνη Παρακολούθηση Ωρίμανσης & Ποιότητας</h1>
+        <div class="article-meta">Γράφτηκε από: Κωνσταντίνος Κωτσιονόπουλος | Γεωπόνος MSc | Δεκέμβριος 2026</div>
+    </div>
+
+    <div class="article-content">
+        <p>Οι μετασυλλεκτικές απώλειες στα νωπά οπωροκηπευτικά υπολογίζονται συχνά μεταξύ 20% και 40% της συνολικής παραγωγής, εξαιτίας της ανεξέλεγκτης ωρίμανσης, της φυσιολογικής υποβάθμισης και της ανάπτυξης παθογόνων μυκήτων κατά τη συντήρηση σε ψυκτικούς θαλάμους. Οι παραδοσιακές μέθοδοι ελέγχου της ποιότητας (όπως η μέτρηση σκληρότητας με πενετρόμετρο ή των διαλυτών στερεών Brix) είναι καταστροφικές, δειγματοληπτικές και δεν αποτυπώνουν τη δυναμική του συνόλου της παρτίδας σε πραγματικό χρόνο. Η σύγχρονη αγροτεχνολογία απαντά σε αυτή την πρόκληση μέσω των <strong>Ηλεκτρονικών Ρινών (Electronic Noses - e-Noses)</strong> και των <strong>αισθητήρων Πτητικών Οργανικών Ενώσεων (Volatile Organic Compounds - VOCs)</strong>.</p>
+
+        <p>Κατά τη διαδικασία της ωρίμανσης ή της πρώιμης μυκητολογικής προσβολής (π.χ. από <em>Botrytis cinerea</em> ή <em>Penicillium expansum</em>), οι καρποί εκπέμπουν χαρακτηριστικά μείγματα πτητικών ουσιών—όπως αιθυλένιο (C₂H₄), αιθανόλη, ακεταλδεΰδη, εστέρες και τερπένια. Μια ηλεκτρονική ρίνα αποτελείται από μια <strong>συστοιχία αισθητήρων αερίων μεταλλικών οξειδίων (MOX/MOS)</strong> ή μικροζυγών κρυστάλλου χαλαζία (QCM), καθένας από τους οποίους παρουσιάζει διαφορετική διασταυρούμενη ευαισθησία. Η επαφή των VOCs με τη θερμαινόμενη ημιαγώγιμη επιφάνεια των αισθητήρων προκαλεί μεταβολή της ηλεκτρικής τους αντίστασης, διαμορφώνοντας ένα σύνθετο «οσφρητικό αποτύπωμα».</p>
+
+        <img src="enose-voc-postharvest.jpg" alt="Συστοιχία αισθητήρων ηλεκτρονικής ρίνας (e-Nose) σε ψυκτικό θάλαμο ελεγχόμενης ατμόσφαιρας" class="article-image">
+
+        <p>Τα πολυδιάστατα σήματα της συστοιχίας επεξεργάζονται επί τόπου με αλγορίθμους <strong>Ανάλυσης Κύριων Συνιστωσών (PCA)</strong> και μοντέλα μηχανικής μάθησης (όπως Random Forest ή Νευρωνικά Δίκτυα). Με τον τρόπο αυτό, το σύστημα διαχωρίζει με υψηλή αξιοπιστία τη φυσιολογική κλιμακτηριακή ωρίμανση από την αναερόβια ζύμωση (λόγω έλλειψης οξυγόνου) ή την έναρξη μετασυλλεκτικής σήψης. Ενσωματώνοντας την ηλεκτρονική ρίνα σε ένα <strong>δίκτυο τηλεμετρίας IoT</strong> μέσα σε θαλάμους Δυναμικής Ελεγχόμενης Ατμόσφαιρας (DCA), τα δεδομένα ενεργοποιούν αυτόματα συστήματα απορρόφησης αιθυλενίου ή ρυθμίζουν τη συγκέντρωση O₂ και CO₂.</p>
+
+        <p>Τα επιστημονικά τεκμηριωμένα πλεονεκτήματα της χρήσης e-Noses στη μετασυλλεκτική διαχείριση περιλαμβάνουν:</p>
+
+        <ul>
+            <li><strong>Μη Καταστροφικός Έλεγχος Παρτίδας:</strong> Η συνεχής παρακολούθηση της ατμόσφαιρας του θαλάμου αντικαθιστά τις επαναλαμβανόμενες δειγματοληψίες, διατηρώντας ανέπαφο το εμπορεύσιμο προϊόν.</li>
+            <li><strong>Πρόβλεψη Διάρκειας Ζωής (Shelf-Life Prediction):</strong> Ο συσχετισμός του προφίλ VOCs με τη φυσιολογική ηλικία του καρπού επιτρέπει στους διαχειριστές να εφαρμόζουν στρατηγική FEFO (First Expired, First Out), δρομολογώντας πρώτα στην αγορά τις παρτίδες που πλησιάζουν το όριο ωρίμανσης.</li>
+            <li><strong>Έγκαιρη Ανίχνευση Σήψης:</strong> Εντοπισμός αλκοολών και εστέρων που παράγονται από αποδομητικούς μύκητες ημέρες πριν εμφανιστούν ορατές κηλίδες στην επιδερμίδα, αποτρέποντας τη διασπορά σε υγιή κιβώτια.</li>
+        </ul>
+
+        <p>Η σύζευξη της χημικής αισθητηριακής τεχνολογίας με την τεχνητή νοημοσύνη αναβαθμίζει ριζικά τη μετασυλλεκτική αλυσίδα. Για τον σύγχρονο γεωπόνο και τους οργανισμούς παραγωγών, οι ηλεκτρονικές ρίνες προσφέρουν ένα αξιόπιστο εργαλείο μείωσης της σπατάλης τροφίμων και μεγιστοποίησης της εμπορικής αξίας των αγροτικών προϊόντων.</p>
+    </div>
+
+    <!-- ΒΙΒΛΙΟΓΡΑΦΙΚΕΣ ΑΝΑΦΟΡΕΣ -->
+    <div class="references">
+        <h4>Επιστημονικές Πηγές:</h4>
+        <ol>
+            <li><strong>Wilson, A. D., & Baietto, M. (2009).</strong> <em>Applications and advances in electronic-nose technologies.</em> Sensors, 9(7), 5099-5148.</li>
+            <li><strong>Loutfi, A., et al. (2015).</strong> <em>Electronic noses for food quality: A review.</em> Journal of Food Engineering, 144, 103-111.</li>
+            <li><strong>Sanaeifar, A., et al. (2017).</strong> <em>Early detection of fungal diseases in stored fruits using electronic nose and machine learning techniques.</em> Computers and Electronics in Agriculture, 134, 139-148.</li>
+            <li><strong>Gomez, A. H., et al. (2008).</strong> <em>Electronic nose technique potential monitoring mandarin maturity.</em> Sensors and Actuators B: Chemical, 113(1), 347-353.</li>
+        </ol>
+    </div>
+
+    <a href="blog.html" class="back-link">← Επιστροφή στο Blog</a>
+</div>
+
+<footer>
+    <p>© 2026 Κωνσταντίνος Κωτσιονόπουλος | Γεωπονικό Blog</p>
+</footer>
+
+</body>
+</html>
