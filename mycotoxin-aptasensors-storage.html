@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Βιοαισθητήρες Απταμερών & Ανίχνευση Μυκοτοξινών | Κωνσταντίνος Κωτσιονόπουλος</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #27ae60;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- NAVBAR --- */
+        .navbar {
+            background-color: #2c3e50 !important;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 2000;
+            height: 50px; 
+            display: flex;
+            align-items: center;
+            padding: 0;
+        }
+
+        .nav-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: inline-block;
+            padding: 6px 12px;
+            color: white !important;
+            border: 1.5px solid #27ae60;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.8em;
+            white-space: nowrap;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: #27ae60;
+        }
+
+        /* --- ARTICLE CONTAINER --- */
+        .container {
+            max-width: 800px; 
+            margin: 100px auto 30px auto; 
+            background: #fff;
+            padding: 50px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        .article-header {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        .article-header h1 {
+            color: var(--primary-color);
+            font-size: 2.2em;
+            line-height: 1.2;
+            margin: 0 0 10px 0;
+        }
+
+        .article-meta {
+            color: #777;
+            font-size: 0.9em;
+            font-style: italic;
+        }
+
+        .article-content p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+            text-align: justify;
+        }
+
+        .article-content ul {
+            margin-bottom: 25px;
+            font-size: 1.1em;
+            background: #fdfdfd;
+            padding: 20px 20px 20px 40px;
+            border-left: 4px solid var(--accent-color);
+            border-radius: 4px;
+        }
+
+        .article-content li {
+            margin-bottom: 10px;
+        }
+        
+        .article-content strong {
+            color: var(--primary-color);
+        }
+
+        .article-image {
+            display: block;
+            width: 100%;
+            max-width: 650px;
+            height: auto;
+            margin: 35px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border: 1px solid #eee;
+        }
+
+        /* --- REFERENCES SECTION --- */
+        .references {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #ccc;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .references h4 {
+            margin: 0 0 10px 0;
+            color: var(--primary-color);
+        }
+
+        .references ol {
+            padding-left: 20px;
+        }
+
+        .references li {
+            margin-bottom: 8px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+            border: 1px solid var(--accent-color);
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .back-link:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            background: #f9f9f9;
+            border-top: 1px solid #ddd;
+            margin-top: 50px;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 600px) {
+            .container { padding: 25px; width: 90%; margin-top: 80px; }
+            .article-header h1 { font-size: 1.6em; }
+            .nav-links a { font-size: 0.75em; padding: 5px 8px; }
+            .nav-links { gap: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-links">
+            <a href="index.html">Βιογραφικό</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Επικοινωνία</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="article-header">
+        <h1>Βιοαισθητήρες Απταμερών (Aptasensors) & IoT: Ανίχνευση Μυκοτοξινών στην Αποθήκευση</h1>
+        <div class="article-meta">Γράφτηκε από: Κωνσταντίνος Κωτσιονόπουλος | Γεωπόνος MSc | Δεκέμβριος 2026</div>
+    </div>
+
+    <div class="article-content">
+        <p>Η μετασυλλεκτική διαχείριση και αποθήκευση σιτηρών, ξηρών καρπών, σταφίδας και ζωοτροφών αποτελεί κρίσιμο κρίκο για την επισιτιστική ασφάλεια. Σύμφωνα με εκτιμήσεις του Οργανισμού Τροφίμων και Γεωργίας (FAO), περίπου το 25% της παγκόσμιας αγροτικής παραγωγής επηρεάζεται ετησίως από μυκοτοξίνες—τοξικούς δευτερογενείς μεταβολίτες μυκήτων των γενών <em>Aspergillus</em>, <em>Penicillium</em> και <em>Fusarium</em>. Ενώσεις όπως η <strong>Αφλατοξίνη B1 (AFB1)</strong>, η <strong>Ωχρατοξίνη Α (OTA)</strong> και η δεοξυνιβαλενόλη (DON) εμφανίζουν ισχυρή καρκινογόνο και ηπατοτοξική δράση, ενώ παραμένουν χημικά σταθερές ακόμη και μετά τη θερμική επεξεργασία. Οι κλασικές εργαστηριακές μέθοδοι προσδιορισμού (HPLC-FLD, LC-MS/MS) απαιτούν χρονοβόρα προετοιμασία και εξειδικευμένο προσωπικό, αφήνοντας μεγάλα χρονικά κενά επιτήρησης. Η σύγχρονη νανοβιοτεχνολογία καλύπτει αυτό το κενό μέσω των <strong>Βιοαισθητήρων Απταμερών (Aptasensors)</strong>.</p>
+
+        <p>Τα <strong>απταμερή (aptamers)</strong> είναι μονόκλωνα συνθετικά ολιγονουκλεοτίδια (DNA ή RNA) μικρού μοριακού βάρους, τα οποία επιλέγονται εργαστηριακά μέσω της μεθόδου SELEX (Systematic Evolution of Ligands by Exponential Enrichment) ώστε να αναδιπλώνονται σε τρισδιάστατες δομές υψηλής συγγένειας και εξειδίκευσης για ένα συγκεκριμένο μόριο-στόχο. Σε αντίθεση με τα παραδοσιακά αντισώματα ζωικής προέλευσης, τα απταμερή παρουσιάζουν εξαιρετική θερμική και χημική σταθερότητα, χαμηλό κόστος σύνθεσης και δυνατότητα αναγέννησης χωρίς απώλεια της δραστικότητάς τους.</p>
+
+        <img src="mycotoxin-aptasensor.jpg" alt="Ηλεκτροχημικός βιοαισθητήρας απταμερών για ανίχνευση μυκοτοξινών σε σιλό" class="article-image">
+
+        <p>Στις σύγχρονες διατάξεις <strong>ηλεκτροχημικών απτα-αισθητήρων (Electrochemical Aptasensors)</strong>, τα ολιγονουκλεοτίδια ακινητοποιούνται στην επιφάνεια ηλεκτροδίων τροποποιημένων με νανοϋλικά άνθρακα (graphene, CNTs) ή νανοσωματίδια χρυσού. Όταν ένα υγρό εκχύλισμα δείγματος διοχετευθεί μέσω ενός <strong>μικρορευστομηχανικού κυκλώματος (microfluidic chip)</strong>, η πρόσδεση της μυκοτοξίνης στο απταμερές προκαλεί μεταβολή της χωρικής του διαμόρφωσης, τροποποιώντας την αντίσταση μεταφοράς φορτίου (μέσω φασματοσκοπίας ηλεκτροχημικής εμπέδησης - EIS) ή το ρεύμα ενός οξειδοαναγωγικού δείκτη (π.χ. μπλε του μεθυλενίου). Το σήμα μεταφράζεται ακαριαία σε ακριβή συγκέντρωση τοξίνης και αποστέλλεται μέσω <strong>δικτύων IoT</strong> στην κεντρική πλατφόρμα διαχείρισης της αποθήκης.</p>
+
+        <p>Τα επιστημονικά τεκμηριωμένα πλεονεκτήματα των απτα-αισθητήρων στη μετασυλλεκτική τεχνολογία περιλαμβάνουν:</p>
+
+        <ul>
+            <li><strong>Ευαισθησία σε Επίπεδο Parts-Per-Trillion (ppt):</strong> Τα όρια ανίχνευσης (LOD) φτάνουν έως τα 0.01–0.1 ng/mL, υπερκαλύπτοντας τα αυστηρά νομοθετικά όρια της Ευρωπαϊκής Ένωσης (Κανονισμός ΕΕ 2023/915) για τα ανθρώπινα τρόφιμα.</li>
+            <li><strong>Σύνδεση με Έξυπνους Αεριστήρες και Αφυγραντήρες:</strong> Ο συνδυασμός με αισθητήρες θερμοκρασίας, σχετικής υγρασίας και ισοδύναμης υγρασίας κόκκου (EMC) επιτρέπει την άμεση ενεργοποίηση συστημάτων ψύξης και αερισμού μόλις εντοπιστούν πρώιμα ίχνη τοξινογένεσης, αναστέλλοντας την επέκταση του μύκητα.</li>
+            <li><strong>Απομόνωση Μολυσμένων Παρτίδων (Batch Segregation):</strong> Η επιτόπια μέτρηση κατά την παραλαβή των προϊόντων αποτρέπει την ανάμειξη υγιών παρτίδων με προσβεβλημένα φορτία στα σιλό, περιορίζοντας τις οικονομικές απώλειες.</li>
+        </ul>
+
+        <p>Η ενσωμάτωση βιοαισθητήρων απταμερών στις υποδομές αποθήκευσης μετατρέπει τον ποιοτικό έλεγχο από μια εκ των υστέρων δειγματοληπτική διαδικασία σε ένα συνεχές, αυτοματοποιημένο σύστημα προληπτικής θωράκισης. Συνδυάζοντας τη μοριακή αναγνώριση με την τηλεμετρία πεδίου, ο σύγχρονος γεωπόνος εξασφαλίζει την υγιεινή των αγροτικών προϊόντων και προστατεύει τη δημόσια υγεία από το χωράφι έως τη μεταποίηση.</p>
+    </div>
+
+    <!-- ΒΙΒΛΙΟΓΡΑΦΙΚΕΣ ΑΝΑΦΟΡΕΣ -->
+    <div class="references">
+        <h4>Επιστημονικές Πηγές:</h4>
+        <ol>
+            <li><strong>Castillo, G., et al. (2015).</strong> <em>Impedimetric DNA aptasensor for sensitive detection of aflatoxin B1 in food.</em> Food Control, 52, 9-18.</li>
+            <li><strong>Vidal, J. C., et al. (2013).</strong> <em>Electrochemical affinity biosensors for detection of mycotoxins: A review.</em> Biosensors and Bioelectronics, 49, 146-158.</li>
+            <li><strong>Rhouati, A., et al. (2013).</strong> <em>Recent developments in aptamer-based biosensors for mycotoxin detection.</em> Toxins, 5(11), 1988-2008.</li>
+            <li><strong>European Commission (2023).</strong> <em>Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food.</em> Official Journal of the European Union, L 119.</li>
+        </ol>
+    </div>
+
+    <a href="blog.html" class="back-link">← Επιστροφή στο Blog</a>
+</div>
+
+<footer>
+    <p>© 2026 Κωνσταντίνος Κωτσιονόπουλος | Γεωπονικό Blog</p>
+</footer>
+
+</body>
+</html>
