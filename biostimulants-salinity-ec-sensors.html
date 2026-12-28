@@ -127,6 +127,52 @@
             border-radius: 8px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.08);
             border: 1px solid #eee;
+            cursor: zoom-in;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+
+        .article-image:hover {
+            opacity: 0.92;
+        }
+
+        /* --- LIGHTBOX (ΜΕΓΕΘΥΝΣΗ ΦΩΤΟΓΡΑΦΙΑΣ) --- */
+        .lightbox-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.88);
+            z-index: 3000;
+            justify-content: center;
+            align-items: center;
+            cursor: zoom-out;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .lightbox-overlay.active {
+            display: flex;
+        }
+
+        .lightbox-overlay img {
+            max-width: 95%;
+            max-height: 92%;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            object-fit: contain;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: #fff;
+            font-size: 2.2em;
+            font-weight: bold;
+            cursor: pointer;
+            line-height: 1;
         }
 
         /* --- REFERENCES SECTION --- */
@@ -208,7 +254,7 @@
     <div class="article-content">
         <p>Η δευτερογενής αλάτωση των γεωργικών εδαφών —κυρίως στις μεσογειακές ζώνες με εντατική άρδευση και υψηλή εξατμισοδιαπνοή— συνιστά μία από τις σοβαρότερες απειλές για τη γεωργική παραγωγικότητα. Η συσσώρευση διαλυτών αλάτων (ιδίως ιόντων Na⁺ και Cl⁻) στη ριζοσφαίρα προκαλεί διπλή καταπόνηση: αφενός δημιουργεί <strong>ωσμωτικό στρες</strong> που εμποδίζει την απορρόφηση νερού από τις ρίζες, και αφετέρου προκαλεί <strong>ιοντική τοξικότητα</strong> και ανταγωνισμό στην πρόσληψη καλίου (K⁺) και ασβεστίου (Ca²⁺). Η σύγχρονη βιώσιμη γεωργία αντιμετωπίζει το φαινόμενο συνδυάζοντας τα <strong>φυσικά βιοδιεγερτικά (biostimulants)</strong> με τη συνεχή παρακολούθηση της <strong>Ηλεκτρικής Αγωγιμότητας (EC)</strong> του εδάφους.</p>
 
-        <p>Στην αιχμή των βιοδιεγερτικών βρίσκονται τα εκχυλίσματα του καφέ θαλάσσιου φύκους <strong><em>Ascophyllum nodosum</em></strong> και οι <strong>χουμικές/φουλβικές ουσίες (humic substances)</strong>. Τα εκχυλίσματα φυκών είναι πλούσια σε βεταΐνες, φλωροταννίνες, φυτοορμόνες (κυτοκινίνες, αυξίνες) και ολιγοσακχαρίτες (όπως λαμιναρίνη). Κατά την εφαρμογή τους, διεγείρουν τη βιοσύνθεση ωσμωλυτών (π.χ. προλίνη και γλυcine betaine) εντός των φυτικών κυττάρων, σταθεροποιούν τις κυτταρικές μεμβράνες και ενεργοποιούν αντιοξειδωτικά ένζυμα (SOD, CAT) που εξουδετερώνουν τις ελεύθερες ρίζες οξυγόνου (ROS).</p>
+        <p>Στην αιχμή των βιοδιεγερτικών βρίσκονται τα εκχυλίσματα του καφέ θαλάσσιου φύκους <strong><em>Ascophyllum nodosum</em></strong> και οι <strong>χουμικές/φουλβικές ουσίες (humic substances)</strong>. Τα εκχυλίσματα φυκών είναι πλούσια σε βεταΐνες, φλωροταννίνες, φυτοορμόνες (κυτοκινίνες, αυξίνες) και ολιγοσακχαρίτες (όπως λαμιναρίνη). Κατά την εφαρμογή τους, διεγείρουν τη βιοσύνθεση ωσμωλυτών (π.χ. προλίνη και glycine betaine) εντός των φυτικών κυττάρων, σταθεροποιούν τις κυτταρικές μεμβράνες και ενεργοποιούν αντιοξειδωτικά ένζυμα (SOD, CAT) που εξουδετερώνουν τις ελεύθερες ρίζες οξυγόνου (ROS).</p>
 
         <img src="biostimulants-ec-sensors.jpg" alt="Αισθητήρας ηλεκτρικής αγωγιμότητας εδάφους EC σε σύστημα στάγδην υδρολίπανσης" class="article-image">
 
@@ -242,6 +288,37 @@
 <footer>
     <p>© 2026 Κωνσταντίνος Κωτσιονόπουλος | Γεωπονικό Blog</p>
 </footer>
+
+<!-- LIGHTBOX OVERLAY & SCRIPT -->
+<div class="lightbox-overlay" id="lightbox">
+    <span class="lightbox-close" id="lightbox-close">&times;</span>
+    <img src="" alt="Μεγέθυνση εικόνας" id="lightbox-img">
+</div>
+
+<script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+
+    document.querySelectorAll('.article-image').forEach(img => {
+        img.addEventListener('click', () => {
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightbox.classList.add('active');
+        });
+    });
+
+    lightbox.addEventListener('click', (e) => {
+        if (e.target !== lightboxImg) {
+            lightbox.classList.remove('active');
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            lightbox.classList.remove('active');
+        }
+    });
+</script>
 
 </body>
 </html>
