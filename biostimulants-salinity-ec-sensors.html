@@ -307,10 +307,9 @@
         });
     });
 
-    lightbox.addEventListener('click', (e) => {
-        if (e.target !== lightboxImg) {
-            lightbox.classList.remove('active');
-        }
+    // Κλείσιμο με κλικ οπουδήποτε (πάνω στη φωτογραφία, στο Χ ή στο φόντο)
+    lightbox.addEventListener('click', () => {
+        lightbox.classList.remove('active');
     });
 
     document.addEventListener('keydown', (e) => {
