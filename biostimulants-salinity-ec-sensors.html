@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Βιοδιεγερτικά Φυκών & Αισθητήρες EC | Κωνσταντίνος Κωτσιονόπουλος</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #27ae60;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- NAVBAR --- */
+        .navbar {
+            background-color: #2c3e50 !important;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 2000;
+            height: 50px; 
+            display: flex;
+            align-items: center;
+            padding: 0;
+        }
+
+        .nav-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: inline-block;
+            padding: 6px 12px;
+            color: white !important;
+            border: 1.5px solid #27ae60;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.8em;
+            white-space: nowrap;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: #27ae60;
+        }
+
+        /* --- ARTICLE CONTAINER --- */
+        .container {
+            max-width: 800px; 
+            margin: 100px auto 30px auto; 
+            background: #fff;
+            padding: 50px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        .article-header {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        .article-header h1 {
+            color: var(--primary-color);
+            font-size: 2.2em;
+            line-height: 1.2;
+            margin: 0 0 10px 0;
+        }
+
+        .article-meta {
+            color: #777;
+            font-size: 0.9em;
+            font-style: italic;
+        }
+
+        .article-content p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+            text-align: justify;
+        }
+
+        .article-content ul {
+            margin-bottom: 25px;
+            font-size: 1.1em;
+            background: #fdfdfd;
+            padding: 20px 20px 20px 40px;
+            border-left: 4px solid var(--accent-color);
+            border-radius: 4px;
+        }
+
+        .article-content li {
+            margin-bottom: 10px;
+        }
+        
+        .article-content strong {
+            color: var(--primary-color);
+        }
+
+        .article-image {
+            display: block;
+            width: 100%;
+            max-width: 650px;
+            height: auto;
+            margin: 35px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border: 1px solid #eee;
+        }
+
+        /* --- REFERENCES SECTION --- */
+        .references {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #ccc;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .references h4 {
+            margin: 0 0 10px 0;
+            color: var(--primary-color);
+        }
+
+        .references ol {
+            padding-left: 20px;
+        }
+
+        .references li {
+            margin-bottom: 8px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+            border: 1px solid var(--accent-color);
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .back-link:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            background: #f9f9f9;
+            border-top: 1px solid #ddd;
+            margin-top: 50px;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 600px) {
+            .container { padding: 25px; width: 90%; margin-top: 80px; }
+            .article-header h1 { font-size: 1.6em; }
+            .nav-links a { font-size: 0.75em; padding: 5px 8px; }
+            .nav-links { gap: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-links">
+            <a href="index.html">Βιογραφικό</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Επικοινωνία</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="article-header">
+        <h1>Βιοδιεγερτικά Φυκών & Αισθητήρες Αγωγιμότητας (EC): Στοχευμένη Αντιμετώπιση της Αλατότητας</h1>
+        <div class="article-meta">Γράφτηκε από: Κωνσταντίνος Κωτσιονόπουλος | Γεωπόνος MSc | Δεκέμβριος 2026</div>
+    </div>
+
+    <div class="article-content">
+        <p>Η δευτερογενής αλάτωση των γεωργικών εδαφών —κυρίως στις μεσογειακές ζώνες με εντατική άρδευση και υψηλή εξατμισοδιαπνοή— συνιστά μία από τις σοβαρότερες απειλές για τη γεωργική παραγωγικότητα. Η συσσώρευση διαλυτών αλάτων (ιδίως ιόντων Na⁺ και Cl⁻) στη ριζοσφαίρα προκαλεί διπλή καταπόνηση: αφενός δημιουργεί <strong>ωσμωτικό στρες</strong> που εμποδίζει την απορρόφηση νερού από τις ρίζες, και αφετέρου προκαλεί <strong>ιοντική τοξικότητα</strong> και ανταγωνισμό στην πρόσληψη καλίου (K⁺) και ασβεστίου (Ca²⁺). Η σύγχρονη βιώσιμη γεωργία αντιμετωπίζει το φαινόμενο συνδυάζοντας τα <strong>φυσικά βιοδιεγερτικά (biostimulants)</strong> με τη συνεχή παρακολούθηση της <strong>Ηλεκτρικής Αγωγιμότητας (EC)</strong> του εδάφους.</p>
+
+        <p>Στην αιχμή των βιοδιεγερτικών βρίσκονται τα εκχυλίσματα του καφέ θαλάσσιου φύκους <strong><em>Ascophyllum nodosum</em></strong> και οι <strong>χουμικές/φουλβικές ουσίες (humic substances)</strong>. Τα εκχυλίσματα φυκών είναι πλούσια σε βεταΐνες, φλωροταννίνες, φυτοορμόνες (κυτοκινίνες, αυξίνες) και ολιγοσακχαρίτες (όπως λαμιναρίνη). Κατά την εφαρμογή τους, διεγείρουν τη βιοσύνθεση ωσμωλυτών (π.χ. προλίνη και γλυcine betaine) εντός των φυτικών κυττάρων, σταθεροποιούν τις κυτταρικές μεμβράνες και ενεργοποιούν αντιοξειδωτικά ένζυμα (SOD, CAT) που εξουδετερώνουν τις ελεύθερες ρίζες οξυγόνου (ROS).</p>
+
+        <img src="biostimulants-ec-sensors.jpg" alt="Αισθητήρας ηλεκτρικής αγωγιμότητας εδάφους EC σε σύστημα στάγδην υδρολίπανσης" class="article-image">
+
+        <p>Ωστόσο, η αποτελεσματικότητα των βιοδιεγερτικών εξαρτάται άμεσα από τον ακριβή χρονισμό της εφαρμογής τους. Αν εφαρμοστούν αφού το αλατούχο στρες προκαλέσει νεκρώσεις στο φύλλωμα, το όφελος είναι περιορισμένο. Μέσω <strong>πολυπαραμετρικών αισθητήρων εδάφους IoT (VWC, Temperature, Bulk/Pore-water EC)</strong> τοποθετημένων σε διαφορετικά βάθη του ριζοστρώματος, το σύστημα καταγράφει διαρκώς τη δυναμική των αλάτων. Όταν η αγωγιμότητα του εδαφικού διαλύματος υπερβεί το κατώφλι ευαισθησίας της καλλιέργειας, το σύστημα υποστήριξης αποφάσεων ενεργοποιεί αυτόματα στοχευμένη υδρολίπανση (fertigation) με βιοδιεγερτικά σε συνδυασμό με ελεγχόμενο κλάσμα έκπλυσης (leaching fraction).</p>
+
+        <p>Τα επιστημονικά τεκμηριωμένα πλεονεκτήματα αυτής της ολοκληρωμένης προσέγγισης περιλαμβάνουν:</p>
+
+        <ul>
+            <li><strong>Προληπτική Ωσμωτική Θωράκιση:</strong> Η έγκαιρη ανίχνευση της ανοδικής τάσης της EC επιτρέπει την εφαρμογή εκχυλισμάτων <em>Ascophyllum nodosum</em> πριν εκδηλωθούν ορατά συμπτώματα εγκαυμάτων στα φύλλα, διατηρώντας υψηλή στοματική αγωγιμότητα.</li>
+            <li><strong>Βελτίωση της Ιοντικής Ισορροπίας (K⁺/Na⁺):</strong> Οι χουμικές ουσίες δεσμεύουν τα περίσσια ιόντα νατρίου στην αργιλοχουμική σύμπλοκη δομή του εδάφους και βελτιώνουν την ικανότητα ανταλλαγής κατιόντων (CEC), διευκολύνοντας την πρόσληψη καλίου και ασβεστίου.</li>
+            <li><strong>Μείωση Κατανάλωσης Νερού Έκπλυσης:</strong> Αντί για εκτεταμένες και ενεργοβόρες πλύσεις του εδάφους με μεγάλες ποσότητες νερού, ο συνδυασμός αισθητήρων EC και βιοδιεγερτικών επιτρέπει την οικονομικότερη διαχείριση των αρδευτικών αποθεμάτων.</li>
+        </ul>
+
+        <p>Η σύγκλιση της φυσιολογίας των φυτών με την τεχνολογία αισθητήρων εδάφους μετατρέπει τη διαχείριση της αλατότητας από παθητική απώλεια απόδοσης σε προληπτική στρατηγική ανθεκτικότητας. Για τον σύγχρονο γεωπόνο, η χρήση βιοδιεγερτικών καθοδηγούμενων από πραγματικά δεδομένα αγωγιμότητας αποτελεί έναν από τους πιο αποδοτικούς πυλώνες της αειφόρου παραγωγής.</p>
+    </div>
+
+    <!-- ΒΙΒΛΙΟΓΡΑΦΙΚΕΣ ΑΝΑΦΟΡΕΣ -->
+    <div class="references">
+        <h4>Επιστημονικές Πηγές:</h4>
+        <ol>
+            <li><strong>Shukla, P. S., et al. (2019).</strong> <em>Ascophyllum nodosum-based biostimulants: Sustainable applications in agriculture for the stimulation of plant growth, stress tolerance, and disease management.</em> Frontiers in Plant Science, 10, 655.</li>
+            <li><strong>du Jardin, P. (2015).</strong> <em>Plant biostimulants: Definition, concept, main categories and regulation.</em> Scientia Horticulturae, 196, 3-14.</li>
+            <li><strong>Canellas, L. P., et al. (2015).</strong> <em>Humic and fulvic acids as biostimulants in horticulture.</em> Scientia Horticulturae, 196, 15-27.</li>
+            <li><strong>Corwin, D. L., & Yemoto, K. (2017).</strong> <em>Salinity: Electrical conductivity and total dissolved solids.</em> Methods of Soil Analysis, 2(1).</li>
+        </ol>
+    </div>
+
+    <a href="blog.html" class="back-link">← Επιστροφή στο Blog</a>
+</div>
+
+<footer>
+    <p>© 2026 Κωνσταντίνος Κωτσιονόπουλος | Γεωπονικό Blog</p>
+</footer>
+
+</body>
+</html>
